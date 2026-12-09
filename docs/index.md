@@ -1,9 +1,15 @@
-# MIDAS Handbook: Applying AI in Research
+# AI in Research Handbook
 
-```{image} _static/MIDAS_ai_logo.png
-:alt: MIDAS AI in Research logo
-:width: 800px
-:align: center
+```{image} _static/handbook_logo.png
+:alt: AI in Research Handbook logo
+:width: 520px
+:class: hb-logo
+```
+
+```{image} _static/midas_logo.png
+:alt: Michigan Institute for Data and AI in Society (MIDAS) logo
+:width: 240px
+:class: hb-logo hb-sponsor
 :target: https://midas.umich.edu
 ```
 
