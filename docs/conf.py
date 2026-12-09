@@ -9,9 +9,9 @@ if os.environ.get('READTHEDOCS') == 'True':
     }
     
 # -- Project info -----------------------------------------------------
-project = 'MIDAS AI in Research'
+project = 'AI in Research Handbook'
 copyright = '2026, Michigan Institute for Data and AI in Society'
-author = 'MIDAS Research Team'
+author = 'Xiao-Su Hu'
 version = '1.0.0'
 release = '1.0.0'
 
@@ -37,3 +37,6 @@ exclude_patterns = ["_build", "Thumbs.db", ".DS_Store"]
 # -- Options for HTML output ------------------------------------------
 html_theme = "sphinx_rtd_theme"
 html_static_path = ["_static"]
+html_title = "AI in Research Handbook"
+html_favicon = "_static/favicon.ico"
+html_css_files = ["custom.css"]

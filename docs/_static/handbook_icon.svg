@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200"><line x1="100.00" y1="24.00" x2="165.82" y2="62.00" stroke="#C9D1DE" stroke-width="9.5" stroke-linecap="round"/>
+<line x1="165.82" y1="62.00" x2="165.82" y2="138.00" stroke="#C9D1DE" stroke-width="9.5" stroke-linecap="round"/>
+<line x1="165.82" y1="138.00" x2="100.00" y2="176.00" stroke="#C9D1DE" stroke-width="9.5" stroke-linecap="round"/>
+<line x1="100.00" y1="176.00" x2="34.18" y2="138.00" stroke="#C9D1DE" stroke-width="9.5" stroke-linecap="round"/>
+<line x1="34.18" y1="138.00" x2="34.18" y2="62.00" stroke="#C9D1DE" stroke-width="9.5" stroke-linecap="round"/>
+<line x1="34.18" y1="62.00" x2="100.00" y2="24.00" stroke="#C9D1DE" stroke-width="9.5" stroke-linecap="round"/>
+<line x1="100" y1="100" x2="100.00" y2="24.00" stroke="#2A9D8F" stroke-width="5.699999999999999" stroke-linecap="round" opacity="0.8"/>
+<line x1="100" y1="100" x2="165.82" y2="62.00" stroke="#3A86C8" stroke-width="5.699999999999999" stroke-linecap="round" opacity="0.8"/>
+<line x1="100" y1="100" x2="165.82" y2="138.00" stroke="#4F5BD5" stroke-width="5.699999999999999" stroke-linecap="round" opacity="0.8"/>
+<line x1="100" y1="100" x2="100.00" y2="176.00" stroke="#7B4FC9" stroke-width="5.699999999999999" stroke-linecap="round" opacity="0.8"/>
+<line x1="100" y1="100" x2="34.18" y2="138.00" stroke="#C0558F" stroke-width="5.699999999999999" stroke-linecap="round" opacity="0.8"/>
+<line x1="100" y1="100" x2="34.18" y2="62.00" stroke="#E07A3F" stroke-width="5.699999999999999" stroke-linecap="round" opacity="0.8"/>
+<circle cx="100.00" cy="24.00" r="16.15" fill="#2A9D8F"/>
+<circle cx="165.82" cy="62.00" r="16.15" fill="#3A86C8"/>
+<circle cx="165.82" cy="138.00" r="16.15" fill="#4F5BD5"/>
+<circle cx="100.00" cy="176.00" r="16.15" fill="#7B4FC9"/>
+<circle cx="34.18" cy="138.00" r="16.15" fill="#C0558F"/>
+<circle cx="34.18" cy="62.00" r="16.15" fill="#E07A3F"/>
+<rect x="81.0" y="81.0" width="38.0" height="38.0" rx="9.5" fill="#14213D" transform="rotate(45 100 100)"/>
+<circle cx="100" cy="100" r="6.84" fill="#fff"/></svg>

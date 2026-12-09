@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="220" viewBox="0 0 660 220"><line x1="100.00" y1="60.00" x2="143.30" y2="85.00" stroke="#C9D1DE" stroke-width="6.25" stroke-linecap="round"/>
+<line x1="143.30" y1="85.00" x2="143.30" y2="135.00" stroke="#C9D1DE" stroke-width="6.25" stroke-linecap="round"/>
+<line x1="143.30" y1="135.00" x2="100.00" y2="160.00" stroke="#C9D1DE" stroke-width="6.25" stroke-linecap="round"/>
+<line x1="100.00" y1="160.00" x2="56.70" y2="135.00" stroke="#C9D1DE" stroke-width="6.25" stroke-linecap="round"/>
+<line x1="56.70" y1="135.00" x2="56.70" y2="85.00" stroke="#C9D1DE" stroke-width="6.25" stroke-linecap="round"/>
+<line x1="56.70" y1="85.00" x2="100.00" y2="60.00" stroke="#C9D1DE" stroke-width="6.25" stroke-linecap="round"/>
+<line x1="100" y1="110" x2="100.00" y2="60.00" stroke="#2A9D8F" stroke-width="3.75" stroke-linecap="round" opacity="0.8"/>
+<line x1="100" y1="110" x2="143.30" y2="85.00" stroke="#3A86C8" stroke-width="3.75" stroke-linecap="round" opacity="0.8"/>
+<line x1="100" y1="110" x2="143.30" y2="135.00" stroke="#4F5BD5" stroke-width="3.75" stroke-linecap="round" opacity="0.8"/>
+<line x1="100" y1="110" x2="100.00" y2="160.00" stroke="#7B4FC9" stroke-width="3.75" stroke-linecap="round" opacity="0.8"/>
+<line x1="100" y1="110" x2="56.70" y2="135.00" stroke="#C0558F" stroke-width="3.75" stroke-linecap="round" opacity="0.8"/>
+<line x1="100" y1="110" x2="56.70" y2="85.00" stroke="#E07A3F" stroke-width="3.75" stroke-linecap="round" opacity="0.8"/>
+<circle cx="100.00" cy="60.00" r="10.625" fill="#2A9D8F"/>
+<circle cx="143.30" cy="85.00" r="10.625" fill="#3A86C8"/>
+<circle cx="143.30" cy="135.00" r="10.625" fill="#4F5BD5"/>
+<circle cx="100.00" cy="160.00" r="10.625" fill="#7B4FC9"/>
+<circle cx="56.70" cy="135.00" r="10.625" fill="#C0558F"/>
+<circle cx="56.70" cy="85.00" r="10.625" fill="#E07A3F"/>
+<rect x="87.5" y="97.5" width="25.0" height="25.0" rx="6.25" fill="#14213D" transform="rotate(45 100 110)"/>
+<circle cx="100" cy="110" r="4.5" fill="#fff"/><text x="200" y="112" font-family="Inter, Inter Display, DejaVu Sans, sans-serif" font-size="54" font-weight="700" fill="#14213D" letter-spacing="-0.5">AI in Research</text><text x="202" y="152" font-family="Inter, Inter Display, DejaVu Sans, sans-serif" font-size="22" font-weight="500" fill="#5A6478" letter-spacing="7">HANDBOOK</text></svg>
